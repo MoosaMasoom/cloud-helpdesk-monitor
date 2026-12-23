@@ -1,0 +1,4 @@
+# No third-party dependencies.
+# cloud-helpdesk-monitor uses only the Python 3.10+ standard library
+# (argparse, dataclasses, sqlite3, urllib, html, unittest, ...).
+# There is nothing to pip install.

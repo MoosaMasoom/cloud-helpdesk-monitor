@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local runtime data (never commit a real ticket database or generated output)
+*.db
+*.sqlite3
+helpdesk.db
+dashboard.html
+
+# Tooling / OS
+.pytest_cache/
+.mypy_cache/
+.DS_Store

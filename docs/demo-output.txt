@@ -1,0 +1,25 @@
+Cloud Helpdesk Monitor — demo (fictional data)
+==============================================
+Generated: 2026-12-23 00:36 UTC
+
+Tickets: 6 total, 5 open (P1=1 P2=3 P3=0 P4=1)
+Open by queue: account=1, cloud=1, hardware=2, network=1
+SLA breached: 1   SLA at risk: 0
+
+Queue (open first, then priority, then SLA deadline):
+  #1 [P1] Customer portal outage — all users affected (assigned, cloud, Priya (cloud), SLA due 12-23 04:01 UTC, on track)
+  #4 [P2] Laptop won't start after update (assigned, hardware, Wiremu (devices), SLA due 12-22 02:36 UTC, breached)
+  #3 [P2] VPN drops for Hamilton office (assigned, network, Wiremu (devices), SLA due 12-23 03:36 UTC, on track)
+  #2 [P2] Cannot login after MFA reset (assigned, account, Aroha (identity), SLA due 12-23 06:36 UTC, on track)
+  #5 [P4] Request: second monitor for desk 12 (assigned, hardware, Wiremu (devices), SLA due 12-25 21:36 UTC, on track)
+  #6 [P2] Password reset completed (resolved, account, unassigned, SLA due 12-23 02:36 UTC, met)
+
+SLA breaches needing escalation:
+  ! #4 [P2] Laptop won't start after update — Wiremu (devices)
+
+Endpoint health (latest check each):
+  UP   API gateway        HTTP 200                     88 ms
+  UP   Customer portal    HTTP 200                     142 ms
+  DOWN Legacy reports     expected HTTP 200, got 503   2040 ms
+  UP   Status page        HTTP 200                     61 ms
+  Checks OK: 75% of 4 endpoint(s)
